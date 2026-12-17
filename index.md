@@ -24,6 +24,7 @@ My research interests include:
 
 
 ## News
+- **[Paper]** [2026-12-17] Our latest work MAADBench is accepted by ICLR 27!
 - **[Demo]** [2026-11-13] Our Demo paper on scalable and Efficient LLM-based log analysis is demonstrated at ICDM Demo 2026!
 - **[Talk]** [2026-10-01] I am honored to be invited by **[Prof. John Paparrizos](https://www.paparrizos.org/)** to give a talk about Agent Reliability and Anomaly Detection at the Database group @ OSU!
 - **[Paper]** [2026-10-01] Excited to release our latest work MAADBench, a long-lived benchmark in Anomaly Detection for Multi-agent systems!
@@ -41,7 +42,7 @@ My research interests include:
 
 
 ## Publications {#publications}
-- **[Preprint 2026]** **Lei Ma**, Dennis M. Hofmann, Haowen Xu, Joshua DeOliveira, Peter M. VanNostrand, Lei Cao, Elke Rundensteiner. *MAADBench: The Refreshable Paradigm for Anomaly Detection in Multi-Agent Systems.* [Paper](https://arxiv.org/abs/2609.36556) [Code](https://github.com/LeiMa0324/MAADBench) [Dataset](https://huggingface.co/datasets/hww123/MAADBench-full)
+- **[ICLR 2027 (Accepted)]** **Lei Ma**, Dennis M. Hofmann, Haowen Xu, Joshua DeOliveira, Peter M. VanNostrand, Lei Cao, Elke Rundensteiner. *MAADBench: The Refreshable Paradigm for Anomaly Detection in Multi-Agent Systems.* [Paper](https://arxiv.org/abs/2609.36556) [Code](https://github.com/LeiMa0324/MAADBench) [Dataset](https://huggingface.co/datasets/hww123/MAADBench-full)
 - **[ICDM 2026 Demo]** **Lei Ma**, Suhani Chaudhary, Ethan Shanbaum, Athanasios Tassiadamis, Peter M. VanNostrand, Dennis M. Hofmann, Haowen Xu, Elke Rundensteiner.  *Detect, Localize, and Explain: Interactive Hierarchical Log Anomaly Analytics with LLM Augmentation.* [Paper](https://arxiv.org/abs/2605.09222)
 - **[ICML 2026]** Haowen Xu, Xue Tan, **Lei Ma**, Zhihao Zhang, Chao Wang, Qingze Wang, Ping Chen, Jun Dai, Xiaoyan Sun.*When Agents Go Rogue: Activation-Based Detection of Malicious Behaviors in Multi-Agent Systems.* [Paper](https://openreview.net/forum?id=BnduUW8izq)
 - **[FaccT 2026]** Peter M. VanNostrand, Dennis M. Hofmann, **Lei Ma**, Elke A. Rundensteiner. *Options Without Agency: Diversity as a Requirement for Fair Actionable Recourse*. [Paper](https://openreview.net/forum?id=zm9BXlH9Re#discussion)
